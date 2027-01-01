@@ -3,7 +3,7 @@
 .DELETE_ON_ERROR:
 CXX ?= c++
 CC ?= cc
-OUTPUT := build/sample-audio-flac.so
+OUTPUT := build/audio-flac.so
 HEADERS := $(wildcard include/infiltratr/*.h)
 FLAGS := -O2 -Iinclude -Wall -Wextra -Wpedantic -Werror -Wshadow
 MODULE_FLAGS := -ffreestanding -fno-builtin -fno-exceptions -fno-rtti -fPIC -fvisibility=hidden \

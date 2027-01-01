@@ -31,7 +31,7 @@ if gh release view "$tag" --json isDraft > /dev/null 2>&1; then
 else
     gh release create "$tag" "dist/$run" "dist/$deb" --target "$GITHUB_SHA" --draft \
         --title "Audio-FLAC $version" \
-        --notes 'Sample provider for the Audio v1 ABI. Both installers place sample-audio-flac.so in /System/Resources/DataTypes/Audio. Only synthetic sample data is supported.'
+        --notes 'Both installers put audio-flac.so in /System/Resources/DataTypes/Audio. The provider ID is audio-flac. This version only recognises test records. Real files remain unsupported.'
 fi
 verify draft
 gh release edit "$tag" --draft=false --latest

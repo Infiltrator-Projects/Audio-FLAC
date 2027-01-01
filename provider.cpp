@@ -2,8 +2,8 @@
 #include <infiltratr/file_providers_v1.h>
 
 namespace {
-// Only the test record belongs to this sample. Never claim a real FLAC file.
-constexpr char signature[] = "sample-audio-flac\n";
+// Accept only the private test record until the file decoder is implemented.
+constexpr char signature[] = "audio-flac\n";
 constexpr size_t prefix = sizeof signature - 1;
 
 int32_t probe(const InfiltratrFileSourceV1 *source)
@@ -74,8 +74,8 @@ constexpr InfiltratrAudioProviderV1 make_table()
     InfiltratrAudioProviderV1 api{};
     api.struct_size = sizeof api;
     api.abi_version = INFILTRATR_AUDIO_PROVIDER_ABI;
-    api.id = "sample-audio-flac";
-    api.name = "FLAC sample";
+    api.id = "audio-flac";
+    api.name = "FLAC";
     api.extensions = "";
     api.probe = probe;
     api.open = open_reader;

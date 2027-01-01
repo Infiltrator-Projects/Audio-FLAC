@@ -6,7 +6,7 @@ export LC_ALL=C
 cd "$(dirname "$0")/.."
 readonly pkg=infiltrator-audio-flac version=$(<VERSION)
 readonly directory='/System/Resources/DataTypes/Audio'
-readonly target="$directory/sample-audio-flac.so"
+readonly target="$directory/audio-flac.so"
 portable="dist/${pkg}_${version}_amd64.deb"
 run="dist/audio-flac-$version-native-installer.run"
 work=$(mktemp -d)
